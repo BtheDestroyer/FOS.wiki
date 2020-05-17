@@ -5,4 +5,5 @@
 | $05000 | $06FFF | OS memory. Writing to this section will likely result in OS instability. |
 | $07000 | $07FFF | Reserved for stack. If the stack grows larger than $FFF values, it will run into OS memory. |
 | $08000 | $13FFF | Video memory. Bytes written here are directly shown on screen. Pixels are in RGB24 format. |
-| $14000 | $15FFF | Unused - reserved. |
+| $14000 | $14000 | VSync register. 1 while drawing, 0 otherwise. |
+| $14001 | $15FFF | Unused - reserved. |
