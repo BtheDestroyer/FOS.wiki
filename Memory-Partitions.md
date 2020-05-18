@@ -6,4 +6,5 @@
 | $07000 | $07FFF | Reserved for stack. If the stack grows larger than $FFF values, it will run into OS memory. |
 | $08000 | $13FFF | Video memory. Bytes written here are directly shown on screen. Pixels are in RGB24 format. |
 | $14000 | $14000 | VSync register. 1 while drawing, 0 otherwise. |
-| $14001 | $15FFF | Unused - reserved. |
+| $14001 | $14001 | Frame counter register. Increments at the end of every frame. |
+| $14002 | $15FFF | Unused - reserved. |
